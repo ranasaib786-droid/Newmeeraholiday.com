@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katra Taxi Service | #1 Luxury Cab Booking in Jammu, Katra, Kashmir, Ladakh & Himachal</title>
+    <meta name="description" content="Best Katra Taxi Service at Shop 22, Jammu Road, Katra. Book Innova Crysta, Force Urbania, Traveller & Volvo Coach for Vaishno Devi, Kashmir, Ladakh, Char Dham & Himachal. Call 7006086838.">
+    <meta name="keywords" content="Katra taxi service, Jammu to Katra cab, Vaishno Devi taxi, Innova Crysta rental Katra, Force Urbania Katra, Kashmir tour taxi, Ladakh cab booking, Char Dham Yatra taxi, Himachal taxi service, 9 Devi darshan cab, Shimla Manali taxi, Dharamshala Dalhousie cab">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "TaxiService",
+      "name": "Katra Taxi Service",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Shop 22, Jammu Road",
+        "addressLocality": "Katra",
+        "addressRegion": "Jammu & Kashmir",
+        "addressCountry": "IN"
+      },
+      "telephone": ["+91-7006086838", "+91-9796867142", "+91-9469073437"],
+      "email": "jammukatrasrinagertaxiservice@gmail.com",
+      "areaServed": ["Katra", "Jammu", "Vaishno Devi", "Kashmir", "Srinagar", "Gulmarg", "Leh Ladakh", "Char Dham", "Himachal Pradesh", "Shimla", "Manali", "Dharamshala", "Dalhousie", "9 Devi Darshan"]
+    }
+    </script>
+    <style>
+        :root {
+            --primary: #6366f1;
+            --secondary: #ec4899;
+            --accent: #f59e0b;
+            --emerald: #10b981;
+            --dark: #0f172a;
+            --light: #f8fafc;
+            --gradient: linear-gradient(135deg, #6366f1 0%, #ec4899 50%, #f59e0b 100%);
+            --card-bg: rgba(255, 255, 255, 0.96);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--dark);
+            color: #334155;
+            overflow-x: hidden;
+        }
+
+        /* Top Bar */
+        .top-bar {
+            background: var(--gradient);
+            color: #fff;
+            padding: 10px 5%;
+            font-size: 14px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            box-shadow: 0 4px 15px rgba(99, 102, 241, 0.3);
+        }
+
+        .top-bar a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+            margin: 0 4px;
+        }
+
+        /* Header / Navbar */
+        header {
+            background: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(10px);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 2px solid rgba(236, 72, 153, 0.3);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 5%;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 800;
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #f1f5f9;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--secondary);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(15, 23, 42, 0.72), rgba(15, 23, 42, 0.92)), url('file_0000000019a88208903c0a35ccfb72d5.png') no-repeat center center/cover;
+            min-height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.2rem, 4.5vw, 4.2rem);
+            color: #fff;
+            font-weight: 800;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero h1 span {
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: #e2e8f0;
+            max-width: 880px;
+            margin-bottom: 30px;
+            line-height: 1.7;
+        }
+
+        .hero-btns {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .btn-glow {
+            background: var(--gradient);
+            color: white;
+            padding: 15px 35px;
+            font-size: 1.05rem;
+            font-weight: 700;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 10px 25px rgba(236, 72, 153, 0.4);
+            transition: 0.3s;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .btn-glow:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 30px rgba(99, 102, 241, 0.6);
+        }
+
+        .btn-whatsapp {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            box-shadow: 0 10px 25px rgba(16, 185, 129, 0.4);
+        }
+
+        /* Container & Sections */
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 80px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.4rem;
+            color: #fff;
+            margin-bottom: 15px;
+            font-weight: 800;
+        }
+
+        .section-title span {
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: #94a3b8;
+            margin-bottom: 50px;
+            font-size: 1.1rem;
+        }
+
+        /* Fleet Grid */
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            transition: 0.3s;
+            border: 2px solid transparent;
+            background-clip: padding-box;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(99, 102, 241, 0.4);
+            border-color: var(--secondary);
+        }
+
+        .card img {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 25px;
+        }
+
+        .card-content h3 {
+            font-size: 1.45rem;
+            color: var(--dark);
+            margin-bottom: 8px;
+            font-weight: 700;
+        }
+
+        .price-tag {
+            font-weight: 700;
+            color: var(--primary);
+            font-size: 1rem;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .card-content p {
+            color: #475569;
+            font-size: 0.95rem;
+            line-height: 1.65;
+            margin-bottom: 20px;
+        }
+
+        /* SEO Content Block */
+        .seo-box {
+            background: linear-gradient(145deg, rgba(30, 41, 59, 0.9), rgba(15, 23, 42, 0.95));
+            border: 1px solid rgba(245, 158, 11, 0.3);
+            border-radius: 24px;
+            padding: 40px;
+            margin-top: 70px;
+            color: #e2e8f0;
+        }
+
+        .seo-box h2 {
+            font-size: 1.9rem;
+            margin-bottom: 20px;
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .seo-box p {
+            line-height: 1.8;
+            color: #cbd5e1;
+            margin-bottom: 16px;
+            font-size: 0.98rem;
+        }
+
+        /* Booking Section */
+        .booking-section {
+            background: linear-gradient(135deg, #1e1b4b 0%, #31103c 100%);
+            border-radius: 30px;
+            padding: 50px;
+            border: 2px solid rgba(236, 72, 153, 0.4);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+            margin-top: 70px;
+        }
+
+        .booking-form {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+        }
+
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 15px;
+            border-radius: 10px;
+            border: 1px solid rgba(255,255,255,0.2);
+            background: rgba(255,255,255,0.08);
+            color: #fff;
+            font-size: 1rem;
+        }
+
+        .form-group input::placeholder {
+            color: #cbd5e1;
+        }
+
+        .form-group select option {
+            background: var(--dark);
+            color: #fff;
+        }
+
+        /* Footer */
+        footer {
+            background: #090d16;
+            color: #94a3b8;
+            padding: 50px 20px 20px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-col h4 {
+            color: #fff;
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .footer-col p, .footer-col li {
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+
+        .footer-col a {
+            color: #cbd5e1;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .footer-col a:hover {
+            color: var(--accent);
+        }
+
+        .copyright {
+            text-align: center;
+            border-top: 1px solid rgba(255,255,255,0.08);
+            padding-top: 20px;
+            font-size: 0.9rem;
+        }
+
+        /* Floating WhatsApp */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #25d366;
+            color: white;
+            width: 62px;
+            height: 62px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 32px;
+            box-shadow: 0 10px 25px rgba(37, 211, 102, 0.5);
+            z-index: 1000;
+            transition: 0.3s;
+            text-decoration: none;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+        }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .booking-section { padding: 30px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div><i class="fas fa-map-marker-alt"></i> Shop 22, Jammu Road, Katra (J&K)</div>
+        <div>
+            <i class="fab fa-whatsapp"></i> WhatsApp & Call: 
+            <a href="https://wa.me/917006086838" target="_blank">7006086838</a> | 
+            <a href="https://wa.me/919796867142" target="_blank">9796867142</a> | 
+            <a href="https://wa.me/919469073437" target="_blank">9469073437</a>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">Katra Taxi Service</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#fleet">Luxury Fleet</a></li>
+            <li><a href="#destinations">Popular Routes</a></li>
+            <li><a href="#seo-info">Why Choose Us</a></li>
+            <li><a href="#contact">Book Now</a></li>
+        </ul>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <h1>India's #1 Luxury Taxi Service for <span>Jammu, Katra, Kashmir, Ladakh & Himachal</span></h1>
+        <p>Headquartered at Shop 22, Jammu Road, Katra (J&K). Book verified executive Innova Crysta, Force Urbania, Tourist Traveller & Volvo Luxury Coaches for Shri Mata Vaishno Devi Yatra, Srinagar, Gulmarg, Leh Ladakh, Char Dham Yatra, Shimla, Manali, Dharamshala, Dalhousie & 9 Devi Darshan.</p>
+        <div class="hero-btns">
+            <a href="#contact" class="btn-glow"><i class="fas fa-calendar-check"></i> Fill Inquiry Form</a>
+            <a href="https://wa.me/917006086838?text=Hello%20Katra%20Taxi%20Service,%20I%20want%20to%20book%20a%20luxury%20cab." class="btn-glow btn-whatsapp" target="_blank"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
+        </div>
+    </section>
+
+    <!-- Fleet Section -->
+    <div class="container" id="fleet">
+        <h2 class="section-title">Our Ultra-Luxury <span>Fleet & Vehicles</span></h2>
+        <p class="section-subtitle">Sanitized, GPS-enabled, mountain-ready vehicles driven by experienced and courteous chauffeurs.</p>
+
+        <div class="grid-3">
+            <!-- Innova Crysta -->
+            <div class="card">
+                <img src="file_0000000019a88208903c0a35ccfb72d5.png" alt="Innova Crysta 6+1 Seater Katra Taxi">
+                <div class="card-content">
+                    <h3>Innova Crysta (6+1 Seater)</h3>
+                    <span class="price-tag">Executive SUV | Dual AC & Captain Seats</span>
+                    <p>The gold standard for family and VIP travel across Jammu, Katra, Kashmir Valley, and Himachal hills. Unmatched suspension, generous luggage capacity, and supreme comfort.</p>
+                    <a href="https://wa.me/917006086838?text=Hello,%20I%20want%20to%20book%20Innova%20Crysta%20(6+1%20Seater)." class="btn-glow" style="padding: 10px 22px; font-size: 0.9rem;" target="_blank"><i class="fab fa-whatsapp"></i> Book Innova Crysta</a>
+                </div>
+            </div>
+
+            <!-- Force Urbania -->
+            <div class="card">
+                <img src="file_00000000ed948208afd0a58eccf771.png" alt="Force Urbania Luxury Van Katra">
+                <div class="card-content">
+                    <h3>Force Urbania Luxury Van</h3>
+                    <span class="price-tag">Next-Gen Luxury Van | Reclining Seats</span>
+                    <p>Travel like royalty with panoramic windows, individual AC vents, USB charging ports, and plush interiors—built for Leh Ladakh expeditions and multi-day family tours.</p>
+                    <a href="https://wa.me/917006086838?text=Hello,%20I%20want%20to%20book%20Force%20Urbania%20Luxury%20Van." class="btn-glow" style="padding: 10px 22px; font-size: 0.9rem;" target="_blank"><i class="fab fa-whatsapp"></i> Book Force Urbania</a>
+                </div>
+            </div>
+
+            <!-- Force Traveller -->
+            <div class="card">
+                <img src="file_00000000433c82088300b6b5df69717a.png" alt="Force Traveller Tourist Katra">
+                <div class="card-content">
+                    <h3>Force Traveller Tourist</h3>
+                    <span class="price-tag">Group Pilgrimage & Tour Specialist</span>
+                    <p>Spacious and dependable high-roof tourist coach ideal for Char Dham Yatra, 9 Devi Darshan, corporate groups, and extended family holidays across North India.</p>
+                    <a href="https://wa.me/917006086838?text=Hello,%20I%20want%20to%20book%20Force%20Traveller%20Tourist." class="btn-glow" style="padding: 10px 22px; font-size: 0.9rem;" target="_blank"><i class="fab fa-whatsapp"></i> Book Traveller</a>
+                </div>
+            </div>
+
+            <!-- Volvo Luxury Coach -->
+            <div class="card">
+                <img src="file_0000000011a082088f3adad22dc2773e.png" alt="Volvo Luxury Coach Bus Katra">
+                <div class="card-content">
+                    <h3>Volvo Luxury Coach</h3>
+                    <span class="price-tag">Multi-Axle Coach | Large Group Tours</span>
+                    <p>Air-suspension luxury bus with ambient curtains, entertainment system, and spacious seating for large yatras, wedding guests, and interstate group tours.</p>
+                    <a href="https://wa.me/917006086838?text=Hello,%20I%20want%20to%20book%20Volvo%20Luxury%20Coach." class="btn-glow" style="padding: 10px 22px; font-size: 0.9rem;" target="_blank"><i class="fab fa-whatsapp"></i> Book Volvo Coach</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Destinations Section -->
+        <div id="destinations" style="margin-top: 85px;">
+            <h2 class="section-title">All-India Top Searched <span>Routes & Packages</span></h2>
+            <p class="section-subtitle">Direct pickups from Jammu Airport, Jammu Tawi Railway Station, Katra & Delhi NCR.</p>
+            <div class="grid-3">
+                <div class="card">
+                    <div class="card-content">
+                        <h3>Katra & Vaishno Devi Yatra</h3>
+                        <span class="price-tag">Jammu – Katra – Shivkhori – Patnitop</span>
+                        <p>24/7 punctual airport and railway station transfers, Banganga drop, Katra local sightseeing, Shivkhori cave temple tours, and complete Vaishno Devi pilgrimage assistance.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-content">
+                        <h3>Kashmir & Leh Ladakh Tours</h3>
+                        <span class="price-tag">Srinagar – Gulmarg – Pahalgam – Leh</span>
+                        <p>Complete Kashmir Valley and high-altitude Ladakh packages covering Dal Lake, Sonamarg, Zojila Pass, Kargil, Nubra Valley, Khardung La, and Pangong Tso Lake.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-content">
+                        <h3>Himachal, Char Dham & 9 Devi</h3>
+                        <span class="price-tag">Shimla – Manali – Dharamshala – Char Dham</span>
+                        <p>Seamless outstation cabs for Shimla, Manali, Dalhousie, Dharamshala, sacred 9 Devi Darshan (Chintpurni, Jwala Ji, Kangra, Chamunda, Naina Devi) and Char Dham Yatra.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Rich SEO Description Block -->
+        <div class="seo-box" id="seo-info">
+            <h2>Trusted Pan-India Transport & Luxury Cab Services from Katra (J&K)</h2>
+            <p><strong>Katra Taxi Service</strong>, located at <strong>Shop 22, Jammu Road, Katra (Jammu & Kashmir)</strong>, is a premier travel and transport provider trusted by thousands of pilgrims, families, and corporate travelers from across India. Whether you are searching for a reliable <strong>Jammu to Katra taxi</strong>, a luxury <strong>Innova Crysta rental in Katra</strong>, or a group <strong>Force Urbania and Tempo Traveller</strong> for North India tours, we deliver transparent pricing, zero hidden charges, and 24/7 on-road support.</p>
+            <p>Our specialized hill-driving fleet covers every major spiritual and holiday circuit: <strong>Shri Mata Vaishno Devi Katra, Jammu, Srinagar, Gulmarg, Pahalgam, Sonamarg, Leh Ladakh, Himachal Pradesh (Shimla, Manali, Kullu, Dharamshala, McLeodganj, Dalhousie, Khajjiar), Uttarakhand Char Dham Yatra (Yamunotri, Gangotri, Kedarnath, Badrinath), and the sacred 9 Devi Darshan Yatra</strong>. Every vehicle undergoes strict safety checks before dispatch so your journey through the Himalayas remains comfortable, safe, and memorable.</p>
+        </div>
+
+        <!-- WhatsApp Booking Form Section -->
+        <div class="booking-section" id="contact">
+            <h2 class="section-title" style="margin-bottom: 10px;">Instant Booking <span>Directly on WhatsApp</span></h2>
+            <p class="section-subtitle" style="margin-bottom: 30px;">Fill out your travel details below—your inquiry will open directly in our official WhatsApp chat!</p>
+            
+            <form class="booking-form" onsubmit="sendToWhatsApp(event)">
+                <div class="form-group">
+                    <input type="text" id="clientName" placeholder="Your Full Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" id="clientPhone" placeholder="Your Mobile / WhatsApp Number" required>
+                </div>
+                <div class="form-group">
+                    <input type="date" id="travelDate" required>
+                </div>
+                <div class="form-group">
+                    <select id="clientVehicle" required>
+                        <option value="">Select Preferred Vehicle</option>
+                        <option value="Innova Crysta (6+1 Seater)">Innova Crysta (6+1 Seater)</option>
+                        <option value="Force Urbania Luxury Van">Force Urbania Luxury Van</option>
+                        <option value="Force Traveller Tourist">Force Traveller Tourist</option>
+                        <option value="Volvo Luxury Coach">Volvo Luxury Coach</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <select id="clientRoute" required>
+                        <option value="">Select Destination / Route</option>
+                        <option value="Katra / Vaishno Devi / Jammu">Katra / Vaishno Devi / Jammu</option>
+                        <option value="Kashmir (Srinagar / Gulmarg / Pahalgam)">Kashmir (Srinagar / Gulmarg / Pahalgam)</option>
+                        <option value="Leh Ladakh Expedition">Leh Ladakh Expedition</option>
+                        <option value="Himachal (Shimla / Manali / Dharamshala / Dalhousie)">Himachal (Shimla / Manali / Dharamshala / Dalhousie)</option>
+                        <option value="Char Dham Yatra">Char Dham Yatra</option>
+                        <option value="9 Devi Darshan Yatra">9 Devi Darshan Yatra</option>
+                        <option value="Custom All-India Tour">Custom All-India Tour</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <select id="whatsappTarget" required>
+                        <option value="917006086838">Send to Helpline 1 (7006086838)</option>
+                        <option value="919796867142">Send to Helpline 2 (9796867142)</option>
+                        <option value="919469073437">Send to Helpline 3 (9469073437)</option>
+                    </select>
+                </div>
+                <div class="form-group" style="grid-column: 1 / -1;">
+                    <button type="submit" class="btn-glow btn-whatsapp" style="width: 100%; justify-content: center; border-radius: 12px; font-size: 1.15rem;"><i class="fab fa-whatsapp"></i> Send Booking Inquiry to WhatsApp</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h4>Katra Taxi Service</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Shop 22, Jammu Road, Katra (J&K)</p>
+                <p>Your premier partner for luxury cabs, Tempo Travellers, Urbania Vans & Volvo Coaches across Jammu, Kashmir, Ladakh, Himachal & Char Dham.</p>
+            </div>
+            <div class="footer-col">
+                <h4>24/7 WhatsApp & Call Helpline</h4>
+                <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/917006086838" target="_blank">+91 7006086838</a></p>
+                <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/919796867142" target="_blank">+91 9796867142</a></p>
+                <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/919469073437" target="_blank">+91 9469073437</a></p>
+            </div>
+            <div class="footer-col">
+                <h4>Email & Support</h4>
+                <p><i class="fas fa-envelope"></i> <a href="mailto:jammukatrasrinagertaxiservice@gmail.com">jammukatrasrinagertaxiservice@gmail.com</a></p>
+                <p><i class="fas fa-clock"></i> Open 24 Hours / 7 Days</p>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 Katra Taxi Service (Shop 22, Jammu Road, Katra, J&K). All Rights Reserved.
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Icon -->
+    <a href="https://wa.me/917006086838?text=Hello%20Katra%20Taxi%20Service,%20I%20want%20to%20book%20a%20taxi." class="whatsapp-float" target="_blank" title="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- WhatsApp Form Script -->
+    <script>
+        function sendToWhatsApp(event) {
+            event.preventDefault();
+            let name = document.getElementById('clientName').value;
+            let phone = document.getElementById('clientPhone').value;
+            let date = document.getElementById('travelDate').value;
+            let vehicle = document.getElementById('clientVehicle.value');
+            let route = document.getElementById('clientRoute').value;
+            let targetNumber = document.getElementById('whatsappTarget').value;
+
+            let whatsappUrl = `https://wa.me/${targetNumber}?text=` + 
+                `*New Luxury Taxi Inquiry - Katra Taxi Service*%0A` +
+                `*Name:* ${encodeURIComponent(name)}%0A` +
+                `*Mobile:* ${encodeURIComponent(phone)}%0A` +
+                `*Travel Date:* ${encodeURIComponent(date)}%0A` +
+                `*Vehicle:* ${encodeURIComponent(vehicle)}%0A` +
+                `*Route/Destination:* ${encodeURIComponent(route)}`;
+
+            window.open(whatsappUrl, '_blank');
+        }
+    </script>
+</body>
+</html>
